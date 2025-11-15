@@ -1,0 +1,31 @@
+schema version {
+    version: "1"
+}
+
+machine settings {
+    version: "3"
+    guid: "16018d31-8bc8-4c5e-bdf6-cb2e6e4abd39"
+    connection-source: "preconfig"
+    server-id: "bde95ab0-0d06-4986-aae3-18f0342a0b7f"
+    connection-set-owner: "NAC-CLUSTER1"
+    connection-set-name: "connection"
+    connection-set-last-modified: "2025-10-24 08:20:31 UTC"
+    connection-set-download-host: "NAC-CLUSTER1:NAC-1"
+    lock-down: "false"
+    block-traffic-on-vpn-disconnect: "false"
+    allow-save: "true"
+    user-connection: "true"
+    splashscreen-display: "true"
+    dynamic-trust: "true"
+    dynamic-connection: "false"
+    eap-fragment-size: "1400"
+    captive-portal-detection: "false"
+    enable-browser: "false"
+    embedded-browser-saml: "false"
+    embedded-cef-browser-saml: "false"
+    FIPSClient: "false"
+    wireless-suppression: "false"
+    clear-smart-card-pin-cache: "false"
+    lockdown-exceptions-configured: "false"
+}
+
